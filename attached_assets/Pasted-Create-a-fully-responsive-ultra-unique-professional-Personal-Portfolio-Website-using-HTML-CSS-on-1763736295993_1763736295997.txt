@@ -1,0 +1,115 @@
+Create a fully responsive, ultra-unique, professional Personal Portfolio Website using HTML + CSS only (no JavaScript unless required for a hamburger menu).
+Do NOT use any generic portfolio patterns or templates — design something distinctive and modern.
+
+🎨 Visual & Style Requirements
+
+Use a professional but artistic theme combining:
+
+soft neon accents
+
+gradient mesh backgrounds
+
+organic shapes or subtle blobs
+
+glassmorphism cards
+
+clean typography (Space Grotesk + Merriweather or similar pairing)
+
+smooth CSS animations (fade-in, hover movement, gradient text)
+
+The site must feel premium, modern, and unique, not like a free template.
+
+📄 Structure
+
+Create two files only:
+
+index.html
+
+style.css
+
+📌 Sections
+1. Header
+
+Logo or monogram
+
+Navigation menu (Home, About, Skills, Contact)
+
+Desktop → inline navigation
+
+Mobile → clean CSS-only hamburger menu
+
+2. Hero Section
+
+Professional layout with left text + right profile card
+
+Headline with animated gradient text
+
+Short description
+
+“Contact Me” button
+
+Include a profile picture container (use a placeholder img)
+
+Hero card with glassmorphism + blob/mesh background
+
+3. About Section
+
+Brief paragraph
+
+Clean, readable, professional spacing
+
+4. Skills Section
+
+At least 6 skills
+
+Use cards with subtle hover effects
+
+Responsive grid:
+
+Desktop → 3 columns
+
+Tablet → 2 columns
+
+Mobile → 1 column
+
+5. Contact Section
+
+Email button
+
+Simple, friendly layout
+
+6. Footer
+
+Copyright
+
+Social media icons (simple emojis or placeholders)
+
+📱 Responsiveness Requirements
+
+No horizontal scroll
+
+Desktop ≥ 1024px → full layout
+
+Tablet 768–1023px → hero reflows, skills grid becomes 2-column
+
+Mobile ≤ 767px → stacked layout + hamburger menu
+
+✨ Additional Details
+
+Use CSS variables for theme colors
+
+Add subtle animations:
+
+fade-in on scroll
+
+hover lifts
+
+floating blob highlights
+
+Use semantic HTML and accessible markup
+
+Code must be clean, minimal, and developer-friendly
+
+🎯 Goal
+
+Generate a high-quality, unique portfolio website that looks hand-crafted and more artistic & professional than typical AI-generated templates.

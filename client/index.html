@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Meta -->
+    <title>Creative Portfolio</title>
+    <meta name="description" content="Professional portfolio of a creative developer specializing in modern web interfaces.">
+    <meta property="og:title" content="Creative Portfolio">
+    <meta property="og:description" content="Unique, professional portfolio featuring modern glassmorphism and neon aesthetics.">
+    <meta property="og:image" content="public/images/Jitu...jpg">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- Background Animation -->
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <a href="#" class="logo">B.J</a>
+
+        <!-- Desktop Menu -->
+        <nav class="desktop-nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Checkbox Hack -->
+        <input type="checkbox" id="menu-toggle" class="mobile-menu-checkbox">
+        <label for="menu-toggle" class="mobile-menu-toggle">
+            <div class="hamburger-lines">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </div>
+        </label>
+
+        <!-- Mobile Menu Overlay -->
+        <nav class="mobile-nav">
+            <a href="#home" onclick="document.getElementById('menu-toggle').checked = false;">Home</a>
+            <a href="#about" onclick="document.getElementById('menu-toggle').checked = false;">About</a>
+            <a href="#skills" onclick="document.getElementById('menu-toggle').checked = false;">Skills</a>
+            <a href="#contact" onclick="document.getElementById('menu-toggle').checked = false;">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h3>Hello, I'm Burle Jitendri</h3>
+                <h1>Building the <span class="gradient-text">Future Web</span></h1>
+                <p>I craft ultra-unique digital experiences with clean code and artistic precision. Focusing on modern interfaces and seamless interactions.</p>
+                <a href="#contact" class="btn-primary">Contact Me</a>
+            </div>
+            
+            <div class="hero-card">
+                <div class="glass-card">
+                    <div class="profile-img-container">
+                        <!-- Profile Image -->
+                        <img src="public/images/Jitu...jpg" alt="Alex Profile" class="profile-img">
+                    </div>
+                </div>
+                <div class="card-badge">
+                    <div class="status-dot"></div>
+                    <span>Open to Work</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            Hi, I’am Burle Jitendri — a passionate Frontend Developer focused on creating clean, responsive, and user-friendly web interfaces.
+            I enjoy building visually appealing layouts and bringing designs to life using HTML, CSS, and JavaScript.
+            Even though I’m a fresher, I’ve spent countless hours practicing real-world projects, improving my code quality, and exploring modern UI patterns. I love solving problems, learning new technologies, and transforming ideas into functional, interactive webpages.
+            I’m currently looking for opportunities where I can apply my skills, grow in a professional environment, and contribute to meaningful digital products.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title" style="text-align: center; width: 100%;">My Expertise</h2>
+        <div class="skills-grid">
+            <!-- Skill 1 -->
+            <div class="skill-card">
+                <h3>Frontend Architecture</h3>
+                <p>Scalable React & Vue applications with robust state management.</p>
+            </div>
+            <!-- Skill 2 -->
+            <div class="skill-card">
+                <h3>Creative CSS</h3>
+                <p>Advanced animations, layouts, and interactive visual effects.</p>
+            </div>
+            <!-- Skill 3 -->
+            <div class="skill-card">
+                <h3>UI/UX Design</h3>
+                <p>Crafting intuitive user journeys with polished aesthetics.</p>
+            </div>
+            <!-- Skill 4 -->
+            <div class="skill-card">
+                <h3>Performance</h3>
+                <p>Optimizing for core web vitals and lightning-fast load times.</p>
+            </div>
+            <!-- Skill 5 -->
+            <div class="skill-card">
+                <h3>Accessibility</h3>
+                <p>Building inclusive web experiences for all users (WCAG).</p>
+            </div>
+            <!-- Skill 6 -->
+            <div class="skill-card">
+                <h3>Modern Tooling</h3>
+                <p>Vite, Webpack, Git workflows, and CI/CD pipelines.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Collaborate</h2>
+        <p style="max-width: 600px; margin: 0 auto 30px;">
+            Have a project in mind? I'm currently available for freelance work and full-time opportunities.
+        </p>
+        <a href="mailto:ji28tu@gmail.com" class="btn-primary">Send an Email</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="socials">
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 Burle Jitendri. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
